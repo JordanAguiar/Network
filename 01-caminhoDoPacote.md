@@ -21,7 +21,7 @@ A ferramenta que separa essas etapas é o `curl`.
 `curl -I https://exemplo.com` &rarr; Só o cabeçalho HTTP, sem baixar a página.  
 `ss -tnp` &rarr; Conexões TCP abertas na sua máquina, com processo.  
 `traceroute exemplo.com` &rarr; O caminho salto a salto até o destino.  
-`curl -o /dev/null '%{time_namelookup} %{time_connect} %{time_appconnect} %{time_starttransfer}\n' https://exemplo.com` &rarr; Tempos de cada etapa do acesso.
+`curl -o /dev/null -s -w '%{time_namelookup} %{time_connect} %{time_appconnect} %{time_starttransfer}\n' https://exemplo.com` &rarr; Tempos de cada etapa do acesso.
 
 ## Camadas e encapsulamento
 
