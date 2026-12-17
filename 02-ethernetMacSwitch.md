@@ -9,6 +9,8 @@ Dentro da rede local, quem manda é o endereço MAC: 48 bits gravados na placa (
 Esse é o motivo de você nao conseguir capturar o tráfego de alguem só ligando o Wireshark. Para ver tudo, SPAN/TAP ou ataque de flooding.  
 SPAN/TAP &rarr; espelhamento de porta via software no switch / hardware dedicado no enlace físico
 
+![alt text](Imagens/image.png)
+
 ## Olhar do defensor
 
 MAC flooding e ARP spoofing são os dois clássicos de camada 2. Defesas: port security (limite de MACs por porta), DHCP snooping e Dynamic ARP Inspection nos switches gerenciáveis.
